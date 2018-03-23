@@ -3,7 +3,7 @@ While building and testing the prototype for the PiCycleSEAT there were some iss
 ### **1) The Resistive Touch Screen**
 The screen used is the 4th revision of the 3.5inch RPi LCD driven by the XPT2046 touch controller. The connector block for this to the RPi pins covers 26 out of the 40 pins including some of the GPIO pins required for the system. The essential pins are only covered but NOT used by the screen. See table of connections below (NC means Not Connected)
 
-![](https://github.com/tamercos/PiCycleSEAT/blob/master/Images%20for%20Wiki/touchscreen%20connections.jpeg)
+
 
 To overcome this, investment was required for the "Adafruit Perma-Proto Pi HAT!" and long header pins which allows access to these covered pins after attaching the screen. 
 
