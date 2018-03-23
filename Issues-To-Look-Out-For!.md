@@ -2,12 +2,16 @@ While building and testing the prototype for the PiCycleSEAT there were some iss
 
 ### **1) The Resistive Touch Screen**
 The screen used is the 4th revision of the 3.5inch RPi LCD driven by the XPT2046 touch controller. The connector block for this to the RPi pins covers 26 out of the 40 pins including some of the GPIO pins required for the system. The essential pins are only covered but NOT used by the screen. See table of connections below (NC means Not Connected)
+
 ![](https://imgur.com/a/2ZBZG)
+
 To overcome this, investment was required for the "Adafruit Perma-Proto Pi HAT!" and long header pins which allows access to these covered pins after attaching the screen. 
+
 ![](https://imgur.com/a/tD55n)
 
 ### **2) HC-SR04 Ultrasound Sensors**
 Half of these sensors purchased were faulty. We have spent considerable time trying to debug the issue and if it is anything we are doing to cause these faults. We can't find anything and it seems to be 'luck of the draw' with them. Watch out. If the code runs but gives unreasonably large or small readings for the ultrasound and causes the code to lag, then either the connection to the HC-SR04 is not stable or the unit is faulty. 
+
 ![](https://imgur.com/a/APu8v)
 
 ### **3) Pi Model Compatibility**
