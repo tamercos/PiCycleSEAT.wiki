@@ -6,3 +6,10 @@ There is no noticeable latency between the ultrasonic sensors and the user feedb
 
 ## GUI
 GUI is implemented using Qt with a refresh rate of 25Hz
+
+## Bus Protocol
+Neither I2C or SPI bus protocols were deemed necessary for this application. Signal are sent using GPIO for simplicity of design.
+
+## Low Level Implementation
+Userspace due to simpler implementation over kernel
+
