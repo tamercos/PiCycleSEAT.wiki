@@ -7,6 +7,7 @@ Paolo Ercolino: Lead on electrical circuitry, PCB design
 
 ## Milestones
 V1 - Ultrasonic sensors operational with vibration discs
+
 V2 - Implementation of GUI
 
 Intermediate versions (e.g. V2.1) correspond to bug fixes, small alterations, and/or minor improvements to code.
