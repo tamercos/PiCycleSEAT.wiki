@@ -1,5 +1,6 @@
 ## Contribution
 Tamer Cosgun: Lead on coding, CAD modelling, finance management
+
 Paolo Ercolino: Lead on electrical circuitry, PCB design
 
 ## Time Management
