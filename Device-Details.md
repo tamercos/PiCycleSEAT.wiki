@@ -13,3 +13,6 @@ Neither I2C or SPI bus protocols were deemed necessary for this application. Sig
 ## Low Level Implementation
 Userspace due to simpler implementation over kernel
 
+## Threads
+Only one thread is sufficient for the application of this code. While the program is running, RPi load is at ~25%, so load alleviation methods are not required. Additional threads could be introduced if responsiveness was problematic. This may occur if sample rate is increased substantially (beyond the default 50Hz).
+
