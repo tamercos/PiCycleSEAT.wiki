@@ -6,6 +6,8 @@ Paolo Ercolino: Lead on electrical circuitry, PCB design
 2 weeks were spent on determining initial hardware requirements, with the remaining duration spent on coding and debugging (total project duration on 10 weeks). Additional hardware purchases were made throughout the project where defects were discovered.
 
 ## Milestones
+Version controll software: Git
+
 V1 - Ultrasonic sensors operational with vibration discs
 
 V2 - Implementation of GUI
